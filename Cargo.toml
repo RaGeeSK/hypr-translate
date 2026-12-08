@@ -1,0 +1,16 @@
+[package]
+name = "screen-translator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11", features = ["v4_22"] }
+async-channel = "2"
+serde_json = "1"
+anyhow = "1"
+libc = "0.2"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true

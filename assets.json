@@ -1,0 +1,286 @@
+{
+  "assets": [
+    {
+      "kind": "ocr",
+      "language": "en",
+      "file": "eng.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/eng.traineddata",
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    {
+      "kind": "ocr",
+      "language": "ru",
+      "file": "rus.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/rus.traineddata",
+      "sha256": "e16e5e036cce1d9ec2b00063cf8b54472625b9e14d893a169e2b0dedeb4df225"
+    },
+    {
+      "kind": "ocr",
+      "language": "de",
+      "file": "deu.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/deu.traineddata",
+      "sha256": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d"
+    },
+    {
+      "kind": "ocr",
+      "language": "fr",
+      "file": "fra.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/fra.traineddata",
+      "sha256": "ced037562e8c80c13122dece28dd477d399af80911a28791a66a63ac1e3445ca"
+    },
+    {
+      "kind": "ocr",
+      "language": "es",
+      "file": "spa.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/spa.traineddata",
+      "sha256": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464"
+    },
+    {
+      "kind": "ocr",
+      "language": "it",
+      "file": "ita.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/ita.traineddata",
+      "sha256": "b8f89e1e785118dac4d51ae042c029a64edb5c3ee42ef73027a6d412748d8827"
+    },
+    {
+      "kind": "ocr",
+      "language": "pt",
+      "file": "por.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/por.traineddata",
+      "sha256": "c4932b937207a9514b7514d518b931a99938c02a28a5a5a553f8599ed58b7deb"
+    },
+    {
+      "kind": "ocr",
+      "language": "pl",
+      "file": "pol.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/pol.traineddata",
+      "sha256": "c4476cdbc0e33d898d32345122b7be1cbf85ace15f920f06c7714756e1ef79b2"
+    },
+    {
+      "kind": "ocr",
+      "language": "uk",
+      "file": "ukr.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/ukr.traineddata",
+      "sha256": "d59e53e2bded32f4445f124b4b00240fcac7e8044c003ab822ccb94f0b3db59b"
+    },
+    {
+      "kind": "ocr",
+      "language": "zh",
+      "file": "chi_sim.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/chi_sim.traineddata",
+      "sha256": "a5fcb6f0db1e1d6d8522f39db4e848f05984669172e584e8d76b6b3141e1f730"
+    },
+    {
+      "kind": "ocr",
+      "language": "ja",
+      "file": "jpn.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/jpn.traineddata",
+      "sha256": "1f5de9236d2e85f5fdf4b3c500f2d4926f8d9449f28f5394472d9e8d83b91b4d"
+    },
+    {
+      "kind": "ocr",
+      "language": "ko",
+      "file": "kor.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/kor.traineddata",
+      "sha256": "6b85e11d9bbf07863b97b3523b1b112844c43e713df8b66418a081fd1060b3b2"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "ru",
+      "directory": "translate-en_ru-1_9",
+      "file": "translate-en_ru-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_ru-1_9.argosmodel",
+      "sha256": "591d743ae103752b88ffc38785c50421320f4eff93c8967e0d3d2e14d4e27811"
+    },
+    {
+      "kind": "translation",
+      "from": "de",
+      "to": "en",
+      "directory": "translate-de_en-1_3",
+      "file": "translate-de_en-1_3.argosmodel",
+      "url": "https://argos-net.com/v1/translate-de_en-1_3.argosmodel",
+      "sha256": "becc2b0011f8249fcb89be9ecb75ba0d876b1fab93c28ee6ff0420936897d637"
+    },
+    {
+      "kind": "translation",
+      "from": "fr",
+      "to": "en",
+      "directory": "translate-fr_en-1_9",
+      "file": "translate-fr_en-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-fr_en-1_9.argosmodel",
+      "sha256": "3b3052fee6bb1e8e8e632a26a723eb2a2c7710dfe73ba61ffd9b83e85d4f14c1"
+    },
+    {
+      "kind": "translation",
+      "from": "es",
+      "to": "en",
+      "directory": "translate-es_en-1_9",
+      "file": "translate-es_en-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-es_en-1_9.argosmodel",
+      "sha256": "c54df2b62fceaf54a3ce5d97db6bf56efd7940063329f6778f4212d2acb370d4"
+    },
+    {
+      "kind": "translation",
+      "from": "it",
+      "to": "en",
+      "directory": "translate-it_en-1_0",
+      "file": "translate-it_en-1_0.argosmodel",
+      "url": "https://argos-net.com/v1/translate-it_en-1_0.argosmodel",
+      "sha256": "d2dd23b8b702f612b8127f07c7a0391f5f2a8b93344e6ddc9dd93c81824e85cb"
+    },
+    {
+      "kind": "translation",
+      "from": "pt",
+      "to": "en",
+      "directory": "translate-pt_en-1_9",
+      "file": "translate-pt_en-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-pt_en-1_9.argosmodel",
+      "sha256": "ae76df6f650895c16f2b582065014fab496755ca846ecb19fae81d51f332a38e"
+    },
+    {
+      "kind": "translation",
+      "from": "pl",
+      "to": "en",
+      "directory": "translate-pl_en-1_9",
+      "file": "translate-pl_en-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-pl_en-1_9.argosmodel",
+      "sha256": "07eda9edbd6ae5121df7c1d7bd847030423269b8c5056f1c222495c4a81e1721"
+    },
+    {
+      "kind": "translation",
+      "from": "uk",
+      "to": "en",
+      "directory": "translate-uk_en-1_9",
+      "file": "translate-uk_en-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-uk_en-1_9.argosmodel",
+      "sha256": "374fd797fd403875c241d018398c77f239b092c6ba5ed7488320838fa1532850"
+    },
+    {
+      "kind": "translation",
+      "from": "zh",
+      "to": "en",
+      "directory": "translate-zh_en-1_9",
+      "file": "translate-zh_en-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-zh_en-1_9.argosmodel",
+      "sha256": "62e7af5a3a48b530e47b7b3e5c78c2de79073ecd815750d2bf3ab35b4a67da2d"
+    },
+    {
+      "kind": "translation",
+      "from": "ja",
+      "to": "en",
+      "directory": "translate-ja_en-1_1",
+      "file": "translate-ja_en-1_1.argosmodel",
+      "url": "https://argos-net.com/v1/translate-ja_en-1_1.argosmodel",
+      "sha256": "623e3477959a815eb0a5ef53e09079ae8f1f9d3bbcd230473baf28c03fb83335"
+    },
+    {
+      "kind": "translation",
+      "from": "ko",
+      "to": "en",
+      "directory": "translate-ko_en-1_1",
+      "file": "translate-ko_en-1_1.argosmodel",
+      "url": "https://argos-net.com/v1/translate-ko_en-1_1.argosmodel",
+      "sha256": "6da8f3db6ca40f42b1875570a1c06856f6e17c7ef62845d85de217ba548c1471"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "zh",
+      "directory": "translate-en_zh-1_9",
+      "file": "translate-en_zh-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_zh-1_9.argosmodel",
+      "sha256": "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "fr",
+      "directory": "translate-en_fr-1_9",
+      "file": "translate-en_fr-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_fr-1_9.argosmodel",
+      "sha256": "3a65ed83364f4e7b06e30f9dd823db1934899ed3ce839e63f46dc7b09dc797b4"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "de",
+      "directory": "translate-en_de-1_3",
+      "file": "translate-en_de-1_3.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_de-1_3.argosmodel",
+      "sha256": "6cd847f0c06c9c66013e6b0932e07fd54a6d90894659c02bf6c5247b72fb25b1"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "it",
+      "directory": "translate-en_it-1_0",
+      "file": "translate-en_it-1_0.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_it-1_0.argosmodel",
+      "sha256": "dde2180001a47904ecbbd688a41e35db8a040e4fd5b52e4f29b4bb499516ab32"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "ja",
+      "directory": "translate-en_ja-1_1",
+      "file": "translate-en_ja-1_1.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_ja-1_1.argosmodel",
+      "sha256": "16300cc4eaa85320520cabcf433b63d01be40ef6966251de72043a083408f716"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "ko",
+      "directory": "translate-en_ko-1_1",
+      "file": "translate-en_ko-1_1.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_ko-1_1.argosmodel",
+      "sha256": "e03d8e65e6d44525ec5808c3409fcf8728c76c2c76925372b6d3dc3278de17fc"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "pl",
+      "directory": "translate-en_pl-1_9",
+      "file": "translate-en_pl-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_pl-1_9.argosmodel",
+      "sha256": "85d865369326b6d8220876fbd7bc552fa5ec8b99e81161fab4a26f78187cedbc"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "pt",
+      "directory": "translate-en_pt-1_9",
+      "file": "translate-en_pt-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_pt-1_9.argosmodel",
+      "sha256": "0c5350a2fa5b923de1346edc0d42e08e38bab2e33cede3a0b9a48eb4281ad8a9"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "es",
+      "directory": "translate-en_es-1_0",
+      "file": "translate-en_es-1_0.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_es-1_0.argosmodel",
+      "sha256": "d698d0ef87ad70d5d184b7fa6965905bf4368f09a2bb9ffb165a79bac96af0c4"
+    },
+    {
+      "kind": "translation",
+      "from": "en",
+      "to": "uk",
+      "directory": "translate-en_uk-1_4",
+      "file": "translate-en_uk-1_4.argosmodel",
+      "url": "https://argos-net.com/v1/translate-en_uk-1_4.argosmodel",
+      "sha256": "037ebc690c0f7287bff01b09006f76707d7089134205a91ef3d823a3c73811e3"
+    },
+    {
+      "kind": "translation",
+      "from": "ru",
+      "to": "en",
+      "directory": "translate-ru_en-1_9",
+      "file": "translate-ru_en-1_9.argosmodel",
+      "url": "https://argos-net.com/v1/translate-ru_en-1_9.argosmodel",
+      "sha256": "e9ba8bf722d10a4a4c39f74289d5938fd47eac08dbe4ed0afd22d89445a5c3ac"
+    }
+  ]
+}

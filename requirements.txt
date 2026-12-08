@@ -1,0 +1,15 @@
+click==8.5.1
+cloudpickle==3.1.3
+ctranslate2==4.9.1
+joblib==1.6.0
+lingua-language-detector==2.1.1
+mock==5.2.0
+numpy==2.4.6
+pillow==13.0.0
+pyyaml==6.0.4
+regex==2026.12.6
+sacremoses==0.1.1
+sentencepiece==0.2.3
+subword-nmt==0.3.8
+tesserocr==2.13.0
+tqdm==4.70.1

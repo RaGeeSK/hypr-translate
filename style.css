@@ -1,0 +1,11 @@
+* { font-family: "JetBrainsMono Nerd Font"; font-size: 14px; }
+window { background: #0e1116; }
+.panel { background: #0e1116; color: #b4b4b4; border-radius: 12px; padding: 14px; border: none; }
+.title { font-weight: bold; }
+.status { color: #949494; font-size: 12px; }
+button, dropdown { background: #191919; color: #b4b4b4; border: none; box-shadow: none; border-radius: 6px; padding: 4px 8px; }
+button:hover { color: #df6464; }
+button:focus, button:focus-visible, dropdown:focus-within { border: none; box-shadow: none; outline-style: none; }
+.panel * { outline-style: none; }
+textview, textview text { background: transparent; color: #b4b4b4; }
+scrolledwindow { border: none; }
