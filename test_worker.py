@@ -54,9 +54,9 @@ class LanguageTests(unittest.TestCase):
 
     def test_manual_language_repeats_ocr(self):
         import io
-        with patch('sys.argv', ['worker.py', '--language', 'ja']), patch('sys.stdin', io.TextIOWrapper(io.BytesIO(b'image'))), patch.object(worker, 'ocr', return_value='こんにちは') as ocr, patch.object(worker, 'translate', return_value='Здравствуйте') as translate, patch.object(worker, 'emit'):
+        with patch('sys.argv', ['worker.py', '--language', 'ja']), patch('sys.stdin', io.TextIOWrapper(io.BytesIO(b'image'))), patch.object(worker, 'ocr', return_value=('こんにちは', 'ja')) as ocr, patch.object(worker, 'translate', return_value='Здравствуйте') as translate, patch.object(worker, 'emit'):
             worker.main()
-        ocr.assert_called_once_with(b'image', 'ja')
+        ocr.assert_called_once_with(b'image', 'ja', with_language=True)
         translate.assert_called_once_with('こんにちは', 'ja', 'ru')
 
     def test_russian_does_not_load_translator(self):
@@ -81,6 +81,34 @@ class LanguageTests(unittest.TestCase):
         out = io.BytesIO()
         image.save(out, format='PNG')
         self.assertEqual(worker.detect(worker.ocr(out.getvalue())), 'pt')
+
+    def test_short_cjk_labels_and_source_hints(self):
+        import io
+        from pathlib import Path
+        from PIL import Image, ImageDraw, ImageFont
+        font_path = Path('/usr/share/fonts/noto-cjk/NotoSansCJK-Regular.ttc')
+        if not font_path.is_file():
+            self.skipTest('Noto CJK font is required for image fixtures')
+        font = ImageFont.truetype(str(font_path), 32)
+        for code, text in [('ja', '設定'), ('ja', '日本語'), ('ja', '保存'), ('ja', '猫'), ('ja', '音楽'), ('ja', '学校'), ('ja', '終了'), ('zh', '这是一个翻译测试。')]:
+            with self.subTest(language=code, text=text):
+                image = Image.new('RGB', (max(100, int(font.getlength(text)) + 40), 85), '#0e1116')
+                ImageDraw.Draw(image).text((20, 15), text, font=font, fill='#b4b4b4')
+                out = io.BytesIO()
+                image.save(out, format='PNG')
+                recognized, language = worker.ocr(out.getvalue(), with_language=True)
+                self.assertEqual(''.join(recognized.split()), text)
+                if text in ('保存', '猫', '学校'):
+                    # These characters are shared verbatim by Chinese and Japanese.
+                    self.assertIn(language, ('ja', 'zh'))
+                else:
+                    self.assertEqual(language, code)
+                manual, selected = worker.ocr(out.getvalue(), code, with_language=True)
+                self.assertEqual(''.join(manual.split()), text)
+                self.assertEqual(selected, code)
+
+    def test_japanese_model_does_not_translate_japanese_as_english(self):
+        self.assertEqual(worker.translate('日本語', 'ja', 'en').strip('.').casefold(), 'japanese')
 
     def test_ocr_dark_and_light(self):
         import io

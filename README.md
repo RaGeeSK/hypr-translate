@@ -31,4 +31,6 @@ Bind the command to a Hyprland shortcut, such as **Super+Shift+T**.
 Settings: `~/.config/screen-translator/config.json`. Theme: `style.css` in the same directory.
 Some language pairs translate through English, which can affect accuracy. Screenshots stay in memory and are not uploaded.
 
-Powered by [Tesseract](https://github.com/tesseract-ocr/tesseract) and [Argos Translate models](https://github.com/argosopentech/argospm-index) via CTranslate2. [GPL-3.0 license](LICENSE).
+Short selections use line-aware OCR; select the source manually for ambiguous Chinese/Japanese characters. Isolated words can still have multiple meanings.
+
+Powered by [Tesseract](https://github.com/tesseract-ocr/tesseract), [Argos Translate models](https://github.com/argosopentech/argospm-index) and [OPUS-MT Japanese–English](https://huggingface.co/Helsinki-NLP/opus-mt-ja-en) via CTranslate2. [GPL-3.0 license](LICENSE).

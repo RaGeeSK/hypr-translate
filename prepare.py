@@ -69,13 +69,29 @@ def main():
                     if not (root / entry.filename).resolve().is_relative_to(root):
                         raise RuntimeError('Unsafe archive path')
                 package.extractall(root)
-            candidates = list(root.glob('*/metadata.json'))
-            if len(candidates) != 1:
-                raise RuntimeError('Missing model metadata')
-            extracted = candidates[0].parent
-            metadata = json.loads(candidates[0].read_text())
-            if (metadata['from_code'], metadata['to_code']) != (asset['from'], asset['to']):
-                raise RuntimeError('Incorrect model language pair')
+            if asset.get('format') == 'marian':
+                import ctranslate2
+                converted = root / 'converted'
+                weights = next(root.glob('*.npz'))
+                vocab = next(root.glob('*vocab.yml'))
+                converter = ctranslate2.converters.MarianConverter(str(weights), [str(vocab), str(vocab)])
+                converter.convert(str(converted / 'model'), quantization='int8')
+                for name in ['source.spm', 'target.spm', 'README.md', 'LICENSE']:
+                    shutil.copy2(root / name, converted / name)
+                (converted / 'metadata.json').write_text(json.dumps({
+                    'from_code': asset['from'], 'to_code': asset['to'],
+                    'tokenizer': 'marian', 'priority': asset.get('priority', 0),
+                    'source': asset['url'], 'sha256': asset['sha256'],
+                }, indent=2) + '\n')
+                extracted = converted
+            else:
+                candidates = list(root.glob('*/metadata.json'))
+                if len(candidates) != 1:
+                    raise RuntimeError('Missing model metadata')
+                extracted = candidates[0].parent
+                metadata = json.loads(candidates[0].read_text())
+                if (metadata['from_code'], metadata['to_code']) != (asset['from'], asset['to']):
+                    raise RuntimeError('Incorrect model language pair')
             model.parent.mkdir(exist_ok=True)
             if model.exists():
                 shutil.rmtree(model)

@@ -169,10 +169,12 @@
       "kind": "translation",
       "from": "ja",
       "to": "en",
-      "directory": "translate-ja_en-1_1",
-      "file": "translate-ja_en-1_1.argosmodel",
-      "url": "https://argos-net.com/v1/translate-ja_en-1_1.argosmodel",
-      "sha256": "623e3477959a815eb0a5ef53e09079ae8f1f9d3bbcd230473baf28c03fb83335"
+      "directory": "opus-ja_en-2019-12-18",
+      "file": "opus-ja-en-2019-12-18.zip",
+      "url": "https://object.pouta.csc.fi/OPUS-MT-models/ja-en/opus-2019-12-18.zip",
+      "sha256": "64cba8697989961ff02bda5834b978345f72635b172f03b55eb4b9464004ced9",
+      "format": "marian",
+      "priority": 100
     },
     {
       "kind": "translation",
